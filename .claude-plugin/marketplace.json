@@ -11,20 +11,12 @@
   },
   "plugins": [
     {
-      "name": "hello-world",
-      "source": "./hello-world",
-      "description": "A simple hello world plugin demonstrating basic slash commands",
-      "version": "1.0.0",
-      "category": "utilities",
-      "keywords": ["example", "demo", "hello-world"]
-    },
-    {
-      "name": "git-helper",
-      "source": "./git-helper",
-      "description": "Git utility commands for common operations",
+      "name": "dev-lifecycle",
+      "source": "./dev-lifecycle",
+      "description": "Development lifecycle commands for GitHub issues and testing workflows",
       "version": "1.0.0",
       "category": "development",
-      "keywords": ["git", "version-control", "utilities"]
+      "keywords": ["github", "issues", "testing", "workflow", "development"]
     }
   ]
 }

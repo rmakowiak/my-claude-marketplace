@@ -1,0 +1,18 @@
+{
+  "name": "dev-lifecycle",
+  "version": "1.0.0",
+  "description": "Development lifecycle commands for GitHub issues and testing workflows",
+  "commands": {
+    "github-issue-commit": "./commands/github-issue/commit.md",
+    "github-issue-create": "./commands/github-issue/create.md",
+    "github-issue-implement": "./commands/github-issue/implement.md",
+    "github-issue-review": "./commands/github-issue/review.md",
+    "github-issue-review-fix": "./commands/github-issue/review/fix.md",
+    "github-issue-review-cleanup": "./commands/github-issue/review/cleanup_review_env.md",
+    "github-issue-review-prepare": "./commands/github-issue/review/prepare_review_env.md",
+    "github-issue-update": "./commands/github-issue/update.md",
+    "test": "./commands/test/test.md",
+    "test-resolve-failed": "./commands/test/resolve_failed_test.md",
+    "test-resolve-failed-e2e": "./commands/test/resolve_failed_e2e_test.md"
+  }
+}
