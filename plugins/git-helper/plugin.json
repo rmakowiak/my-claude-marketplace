@@ -1,0 +1,8 @@
+{
+  "name": "git-helper",
+  "version": "1.0.0",
+  "description": "Git utility commands",
+  "commands": {
+    "git-status": "./commands/git-status.md"
+  }
+}

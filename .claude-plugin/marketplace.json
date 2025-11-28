@@ -1,0 +1,30 @@
+{
+  "name": "my-claude-marketplace",
+  "owner": {
+    "name": "Roman Makovyak",
+    "email": "user@example.com"
+  },
+  "metadata": {
+    "description": "A custom Claude Code marketplace with useful plugins",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "source": "./hello-world",
+      "description": "A simple hello world plugin demonstrating basic slash commands",
+      "version": "1.0.0",
+      "category": "utilities",
+      "keywords": ["example", "demo", "hello-world"]
+    },
+    {
+      "name": "git-helper",
+      "source": "./git-helper",
+      "description": "Git utility commands for common operations",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["git", "version-control", "utilities"]
+    }
+  ]
+}
