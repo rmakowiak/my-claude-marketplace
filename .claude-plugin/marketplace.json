@@ -5,7 +5,7 @@
     "email": "user@example.com"
   },
   "metadata": {
-    "description": "A custom Claude Code marketplace with useful plugins",
+    "description": "Development lifecycle marketplace for GitHub issue management and testing workflows",
     "version": "1.0.0",
     "pluginRoot": "./plugins"
   },
