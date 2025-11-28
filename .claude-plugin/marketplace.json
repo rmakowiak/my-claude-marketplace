@@ -12,7 +12,7 @@
   "plugins": [
     {
       "name": "dev-lifecycle",
-      "source": "./dev-lifecycle",
+      "source": "./plugins/dev-lifecycle",
       "description": "Development lifecycle commands for GitHub issues and testing workflows",
       "version": "1.0.0",
       "category": "development",
